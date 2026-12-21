@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://raheel929.github.io/atrafi-travel-agency/sitemap.xml
